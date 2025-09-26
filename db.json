@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    { "id": 1, "text": "Finish assignment (due: Friday)", "completed": false },
+    { "id": 2, "text": "Prepare slides for presentation (due: Wednesday)", "completed": false },
+    { "id": 3, "text": "Reply to project emails (due: Tuesday)", "completed": false },
+    { "id": 4, "text": "Buy groceries 🛒 (due: Saturday)", "completed": false },
+    { "id": 5, "text": "Gym workout 🏋️ (due: Monday, Wednesday, Friday)", "completed": false },
+    { "id": 6, "text": "Call mom ❤️ (due: Sunday)", "completed": false },
+    { "id": 7, "text": "Finish JavaScript tutorial (due: Thursday)", "completed": false },
+    { "id": 8, "text": "Practice GitHub commands (due: Friday)", "completed": false },
+    { "id": 9, "text": "Read 20 pages of novel (daily)", "completed": false },
+    { "id": 10, "text": "Drink 2L water 💧 (daily)", "completed": false },
+    { "id": 11, "text": "10 min meditation 🧘 (daily)", "completed": false },
+    { "id": 12, "text": "Sleep before 11pm 🌙 (daily)", "completed": false }
+  ]
+}

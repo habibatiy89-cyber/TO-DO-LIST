@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TO-DO LIST WITH DAYS ✅</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📋 MY TO-DO LIST</h1>
+
+  <!-- Input to add a new task with day category -->
+  <form id="task-form">
+    <input type="text" id="task-input" placeholder="✍️ Enter a new task">
+    
+    <!-- Dropdown for selecting a day -->
+    <select id="day-select">
+      <option value="Monday">📅 Monday</option>
+      <option value="Tuesday">📅 Tuesday</option>
+      <option value="Wednesday">📅 Wednesday</option>
+      <option value="Thursday">📅 Thursday</option>
+      <option value="Friday">📅 Friday</option>
+      <option value="Saturday">📅 Saturday</option>
+      <option value="Sunday">📅 Sunday</option>
+    </select>
+
+    <button type="submit">➕ Add Task</button>
+  </form>
+
+  <!-- Section for task filters -->
+  <div id="filters">
+    <button data-filter="all">📌 All</button>
+    <button data-filter="complete">✅ Completed</button>
+    <button data-filter="incomplete">🕓 Incomplete</button>
+  </div>
+
+  <!-- Container for tasks grouped by day -->
+  <div id="day-containers"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
